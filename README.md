@@ -11,8 +11,8 @@ You can download both without a GitHub account.
 ## In short
 
 1. Download the zip.
-2. Upload it in your assistant. In ChatGPT open **Plugins**, choose **Add**, then **Upload plugin archive**. In Claude open
-   **Customize > Plugins** and choose **Upload plugin**.
+2. Upload it in your assistant. In ChatGPT open **Plugins**, choose **Add**, then **Upload plugin archive**. In
+   Claude open **Plugins**, choose **Add**, then **Upload plugin**.
 3. Connect the plugin and choose **Continue with GitHub**. You see the brains your GitHub account can read.
 4. Ask "Which Yopeso brains can I use?"
 
